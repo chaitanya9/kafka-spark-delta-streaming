@@ -1,0 +1,2 @@
+kafka-python>=2.0.2   # producer only
+# pyspark + delta-spark are provided by your Spark/Databricks cluster
